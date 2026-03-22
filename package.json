@@ -1,0 +1,8 @@
+{
+  "name": "notion-news-bot",
+  "type": "module",
+  "dependencies": {
+    "@notionhq/client": "^2.2.0",
+    "rss-parser": "^3.13.0"
+  }
+}
